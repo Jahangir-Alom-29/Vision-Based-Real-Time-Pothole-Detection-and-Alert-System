@@ -1,0 +1,20 @@
+# Virtual Environment Setup
+py -3.11 -m venv myvenv
+
+# Activate Virtual Environment
+.\myvenv\Scripts\activate
+
+# Install Dependencies
+pip install -r requirements.txt
+
+# Run Pothole Detection (Interactive)
+python pothole_detection.py
+
+# Run Simple Detection (Edit API key first)
+python simple_detection.py
+
+# Deactivate Virtual Environment
+deactivate
+
+# Remove Virtual Environment (if needed)
+Remove-Item -Recurse -Force myvenv
